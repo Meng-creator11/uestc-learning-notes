@@ -1,0 +1,14 @@
+{
+    "files.encoding": "utf8",
+    "files.autoGuessEncoding": true,
+    "files.eol": "\r\n",
+
+    "code-runner.runInTerminal": true,
+    "code-runner.saveAllFilesBeforeRun": true,
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.preserveFocus": false,
+    "code-runner.executorMap": {
+        "c": "powershell -NoProfile -ExecutionPolicy Bypass -File \"$workspaceRoot\\tools\\cc-build.ps1\" -Source \"$fullFileName\" -Run",
+        "cpp": "powershell -NoProfile -ExecutionPolicy Bypass -File \"$workspaceRoot\\tools\\cc-build.ps1\" -Source \"$fullFileName\" -Run"
+    }
+}

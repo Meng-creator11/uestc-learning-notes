@@ -5,10 +5,15 @@
 *.tmp
 
 # 编辑器配置
-.vscode/
+# .vscode 里的 tasks / launch / c_cpp_properties / settings 要跟仓库走，
+# 否则换台机器或重新 clone 之后又得从头配一遍。
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/c_cpp_properties.json
+!.vscode/settings.json
 .idea/
 *.swp
-launch.json
 
 # 系统文件
 .DS_Store
