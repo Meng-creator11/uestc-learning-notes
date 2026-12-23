@@ -55,6 +55,8 @@
             "command": "D:/mingw64/bin/gcc.exe",
             "args": [
                 "-fdiagnostics-color=always",
+                "-finput-charset=UTF-8",
+                "-fexec-charset=GBK",
                 "-g",
                 "${file}",
                 "-o",

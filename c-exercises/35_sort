@@ -1,0 +1,42 @@
+#include <stdio.h>
+void bubble_sort(int *p,int n)
+{
+    int *temp = p;
+    for (int i = 0; i < n; i++)
+    {
+        p=temp;
+        for(int j=0;j<n-i-1;j++,p++)
+        {
+            if((*p>*(p+1)&&(*p%2)==(*(p+1)%2)||(*p%2==0&&*(p+1)%2==1)))
+            {
+                int k=*p;
+                *p=*(p+1);
+                *(p+1)=k;
+            }
+        }
+    }
+}
+int main()
+{
+    int a[10];
+    int n=0;
+    for(int i=0;i<10;i++)
+    {
+        int temp=0;
+        scanf("%d",&temp);
+        if(temp<0)
+        break;
+        else
+        {
+            a[i] = temp;
+            n++;
+        }
+    }
+    int *p=a;
+    bubble_sort(p,n);
+    for(int i=0;i<n;i++)
+    {
+        printf("%d ",a[i]);
+    }
+    return 0;
+}
