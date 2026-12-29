@@ -81,6 +81,9 @@ if ($isCpp) {
 $compilerArgs = @(
     '-x', $langArg,
     "-std=$stdArg",
+    # 仓库源码统一为 UTF-8；Windows 终端默认按 GBK（代码页 936）解码程序输出
+    '-finput-charset=UTF-8',
+    '-fexec-charset=GBK',
     '-g',
     '-fdiagnostics-color=always',
     $full,
